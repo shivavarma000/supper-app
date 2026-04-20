@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#007bff">
+
+<link rel="apple-touch-icon" href="icon-192x192.png">
+    <title>My Super App - All in One</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h1>Varma services</h1>
+        <p>Everything you need, in one place.</p>
+    </header>
+
+    <div class="services-container">
+        <div class="service-card">
+            <h2>🍔 Food Delivery</h2>
+            <p>Order from your favorite restaurants.</p>
+            <button>Order Food</button>
+        </div>
+
+        <div class="service-card">
+            <h2>🚗 Book a Ride</h2>
+            <p>Quick and safe cabs to your destination.</p>
+            <button>Find a Cab</button>
+        </div>
+
+        <div class="service-card">
+            <h2>🛍️ Shopping</h2>
+            <p>Groceries, electronics, and daily needs.</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="service-card">
+            <h2>💻 Digital Services</h2>
+            <p>Resume making, project help & web design.</p>
+            <button>Book Service</button>
+        </div>
+    </div>
+
+    <div class="booking-section">
+        <h2>Quick Booking / Inquiry</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="text" placeholder="What do you need?" required>
+            <button type="button">Send Request</button>
+        </form>
+    </div>
+<script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((reg) => console.log('Service Worker Registered!', reg))
+            .catch((err) => console.log('Service Worker Error:', err));
+        });
+      }
+    </script>
+</body>
+</html>
